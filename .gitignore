@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Local Netlify folder
+.netlify
+
+# Local agent work artifacts
+.superpowers

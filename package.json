@@ -1,0 +1,31 @@
+{
+  "name": "juego-stop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:online": "npx netlify dev --offline",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "node --import tsx --test",
+    "netlify:build": "npx netlify build",
+    "deploy:preview": "npx netlify deploy --dir=dist",
+    "deploy:prod": "npx netlify deploy --dir=dist --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.1.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^5.3.0",
+    "@types/node": "^22.19.19",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.1.3"
+  }
+}
